@@ -1,7 +1,7 @@
 # Editing Operations
 * Translate any object in local or global axes. Align to grid via origin, vertex, bounding box vertex, or other user-defined point.
-* Rotate any object around local or global axes, or user-defined axis. Rotate around origin or other user-defined point.
-* Scale any compatible object in local or global axes. Allow scaling from origin or from edge of bounding box, and along any combination of the chosen axes (ie. single axis, two axes or all three axes).
+* Rotate any object around local or global axes, or user-defined axis. Rotate around origin, centroid or other user-defined point.
+* Scale any compatible object in local or global axes. Allow scaling from origin, centroid or from edge of bounding box, and along any combination of the chosen axes (ie. single axis, two axes or all three axes).
 * Align operations to a grid. The grid can be aligned to world axes, or to the axes of a specific object.
 * Change the grid's resolution, between 1 and 512 units, in powers of two.
 
@@ -13,6 +13,22 @@
 * Create cuboid brushes via a bounding box, aligned to the grid. Clicking and dragging should resize the box in two dimensions; rolling the mouse wheel should change the depth in the third dimension.
 * Create more complex brush primitives, eg. cylinders, toruses, arches.
 * Update complex brush primitives live as their parameters are changed. Allow the user to modify a complex primitive's parameters for as long as possible, eg. until a clip operation converts a cylinder down to being a standard brush.
+
+# Texturing
+* Apply a given texture to a brush face by clicking on the face.
+* "Paint" the same texture onto multiple brush faces by clicking and dragging the mouse across all the faces.
+* Configure the texture axes to be defined relative to the brush, the parent or the world.
+* Translate and scale the texture by inputting numerical values.
+* Align the texture to the left, right, top, bottom or centre of the brush face.
+* Fit the texture to the brush face horizontally, vertically or in both axes.
+* Drag the texture with the mouse to translate it on the brush face.
+
+# Displacements
+* Convert a brush face to or from a displacement face.
+* Transform displacement vertices in the same way as a 3D modelling program would allow: translation, rotation and scale.
+* Align translation operations to a given vertex or to a user-defined point.
+* Specify the axis of rotation to be a world axis, an object axis or some user-defined axis. Rotate around the centroid or a user-defined point.
+* Scale points in local or global axes. Scale from centroid or from one edge of the bounds of the selected vertices. Scale on any combination of the chosen axes.
 
 #Entities
 * Create entities of a given type by clicking on the desired location in the 3D view.
