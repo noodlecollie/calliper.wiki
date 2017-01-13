@@ -1,3 +1,9 @@
+# Projects
+* Create project files, which encompass all files relevant to the given project. This includes individual map files, custom contents, metadata, etc.
+* Add and remove files from the project. File paths are relative to the project file, and do not have to be underneath it in the file system tree.
+* Display project files in a tree view.
+* Open a file by double-clicking it in the tree view. Files that the application cannot open should prompt the user to select an appropriate program.
+
 # Editing Operations
 * Translate any object in local or global axes. Align to grid via origin, vertex, bounding box vertex, or other user-defined point.
 * Rotate any object around local or global axes, or user-defined axis. Rotate around origin, centroid or other user-defined point.
@@ -24,6 +30,14 @@
 * Fit the texture to the brush face horizontally, vertically or in both axes.
 * Drag the texture with the mouse to translate it on the brush face.
 
+# Texture Browsing
+* Choose a texture from a list of available textures.
+* See a preview of each texture, whose representation is as close as possible to its in-game appearance. This includes animating textures, displaying reflection/refraction effects, etc.
+* Filter textures by keyword and by file name.
+* Assign textures to automatic groups (eg. skybox, UI, etc.) and to user-defined groups, and filter by group.
+
+# Model Browsing
+
 # Displacements
 * Convert a brush face to or from a displacement face. Specify the density of the vertices on the face.
 * Transform displacement vertices in the same way as a 3D modelling program would allow: translation, rotation and scale.
@@ -42,4 +56,9 @@
 
 # Compiling
 * Configure the compile pipeline stages.
-* Specify the input parameters to each stage, with the ability to choose from a number of variables that relate to the current map or project, eg. map file name.
+* Specify the program and input parameters for each stage, with the ability to choose from a number of variables that relate to the current map or project, eg. map file name, custom content to embed, etc.
+
+# Configuration
+* Change the style sheet for the application.
+* Configure a list of bookmarks to useful websites, eg. TF2Maps.
+* Specify the FGD and paths to be used for the current game configuration.
