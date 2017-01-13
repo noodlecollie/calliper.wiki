@@ -4,6 +4,7 @@
 * Scale any compatible object in local or global axes. Allow scaling from origin, centroid or from edge of bounding box, and along any combination of the chosen axes (ie. single axis, two axes or all three axes).
 * Align operations to a grid. The grid can be aligned to world axes, or to the axes of a specific object.
 * Change the grid's resolution, between 1 and 512 units, in powers of two.
+* Assign parents to objects, where transformations to the parent affect the children.
 
 # Camera Control
 * Navigate the camera through mouse-look controls, toggleable on or off via a key. The speed and sensitivity of the controls should be configurable.
@@ -24,11 +25,13 @@
 * Drag the texture with the mouse to translate it on the brush face.
 
 # Displacements
-* Convert a brush face to or from a displacement face.
+* Convert a brush face to or from a displacement face. Specify the density of the vertices on the face.
 * Transform displacement vertices in the same way as a 3D modelling program would allow: translation, rotation and scale.
 * Align translation operations to a given vertex or to a user-defined point.
 * Specify the axis of rotation to be a world axis, an object axis or some user-defined axis. Rotate around the centroid or a user-defined point.
 * Scale points in local or global axes. Scale from centroid or from one edge of the bounds of the selected vertices. Scale on any combination of the chosen axes.
+* Apply translation operations to displacement vertices using specialised manipulation brushes, eg. raise/lower, flatten, smooth, noise. Each brush type should be configurable with falloffs, etc.
+* Allow brush manipulations to act along the current face normal, any of the global or local axes, or along a user-defined axis.
 
 #Entities
 * Create entities of a given type by clicking on the desired location in the 3D view.
