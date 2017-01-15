@@ -13,8 +13,8 @@
 * Assign parents to objects, where transformations to the parent affect the children.
 
 # Camera Control
-* Navigate the camera through mouse-look controls, toggleable on or off via a key. The speed and sensitivity of the controls should be configurable.
-* Control the camera as in 3D modelling software, using orbit, track and dolly motions. The sensitivity of these controls should also be configurable (could use sensitivity from above).
+* Navigate the camera through mouse-look controls, toggleable on or off via a key.
+* Control the camera as in 3D modelling software, using orbit, track and dolly motions.
 
 # Brushes
 * Create cuboid brushes via a bounding box, aligned to the grid. Clicking and dragging should resize the box in two dimensions; rolling the mouse wheel should change the depth in the third dimension.
@@ -61,3 +61,7 @@ _Same principles apply to both textures and models._
 * Change the style sheet for the application.
 * Configure a list of bookmarks to useful websites, eg. TF2Maps.
 * Specify the FGD and paths to be used for the current game configuration.
+* Configure speed and sensitivity for camera.
+
+# FGD
+* Display FGD help for given item as auto-generated rich text, with contents, links, etc. Include support for Markdown?
