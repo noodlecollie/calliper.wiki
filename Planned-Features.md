@@ -30,13 +30,12 @@
 * Fit the texture to the brush face horizontally, vertically or in both axes.
 * Drag the texture with the mouse to translate it on the brush face.
 
-# Texture Browsing
-* Choose a texture from a list of available textures.
-* See a preview of each texture, whose representation is as close as possible to its in-game appearance. This includes animating textures, displaying reflection/refraction effects, etc.
-* Filter textures by keyword and by file name.
-* Assign textures to automatic groups (eg. skybox, UI, etc.) and to user-defined groups, and filter by group.
-
-# Model Browsing
+# Texture and Model Browsing
+_Same principles apply to both textures and models._
+* Choose an item from a tree of available items.
+* See a preview of each item, whose representation is as close as possible to its in-game appearance. This includes animating textures, displaying reflection/refraction effects, displaying animations and skins, etc.
+* Filter item by keyword and by file name.
+* Assign items to automatic groups (eg. skybox, UI, detail, etc.) and to user-defined groups, and filter by group.
 
 # Displacements
 * Convert a brush face to or from a displacement face. Specify the density of the vertices on the face.
